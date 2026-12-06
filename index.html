@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Street Racing 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <div id="game">
+    <div id="hud">
+      <div class="speed-box">
+        <strong id="speed">0</strong>
+        <small>KM/H</small>
+      </div>
+      
+      <div class="gear-box">
+        <small>TRANSMISSION</small>
+        <strong>AUTO <span id="gear">1</span></strong>
+      </div>
+      
+      <div class="distance-box">
+        <small>DISTANCE</small>
+        <strong id="distance">0 m</strong>
+      </div>
+    </div>
+    
+    <div id="warning">TRAFFIC AHEAD!</div>
+    
+    <div id="controls">
+      <button id="left">◀</button>
+      <button id="right">▶</button>
+    </div>
+    
+    <div id="menu" class="overlay">
+      <h1>STREET RACING 3D</h1>
+      <p>Drive fast. Avoid traffic.</p>
+      <button id="start">START RACE</button>
+    </div>
+    
+    <div id="gameOver" class="overlay hidden">
+      <h1>GAME OVER</h1>
+      <p>Distance: <span id="finalDistance">0</span> m</p>
+      <p>Top speed: <span id="topSpeed">0</span> KM/H</p>
+      <button id="retry">TRY AGAIN</button>
+      <button id="exit">EXIT</button>
+    </div>
+  </div>
+  
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>

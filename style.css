@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body {
+  background: #050505;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#game {
+  position: relative;
+  width: 100vw;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#hud {
+  position: absolute;
+  top: 15px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  color: white;
+  pointer-events: none;
+}
+
+.speed-box,
+.gear-box,
+.distance-box {
+  background: #111c;
+  border: 1px solid #ffffff35;
+  border-radius: 10px;
+  padding: 9px 13px;
+  text-align: center;
+  min-width: 85px;
+}
+
+.speed-box strong {
+  display: block;
+  color: #ff3030;
+  font-size: 32px;
+}
+
+.gear-box strong,
+.distance-box strong {
+  display: block;
+  font-size: 19px;
+  margin-top: 5px;
+}
+
+#hud small {
+  color: #bbb;
+  font-size: 10px;
+}
+
+#warning {
+  position: absolute;
+  top: 110px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ff3838;
+  font-weight: bold;
+  display: none;
+  text-shadow: 0 0 10px red;
+}
+
+#controls {
+  position: absolute;
+  bottom: 25px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 25px;
+}
+
+#controls button {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  border: 2px solid #ffffff80;
+  background: #111c;
+  color: white;
+  font-size: 30px;
+  touch-action: none;
+}
+
+#controls button:active {
+  background: #e32222;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: #000d;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay h1 {
+  color: #ff3030;
+  font-size: 32px;
+}
+
+.overlay p {
+  color: #ddd;
+}
+
+.overlay button {
+  width: 190px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #e32222;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.hidden {
+  display: none !important;
+}
